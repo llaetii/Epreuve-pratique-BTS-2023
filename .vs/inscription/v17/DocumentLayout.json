@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laeti\\Documents\\inscription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|c:\\users\\laeti\\documents\\inscription\\inscription\\uc_afficherterr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_afficherterr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\uc_afficherterr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_afficherterr.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\uc_enregistrercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_enregistrercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\uc_affichercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_affichercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\form_accueil.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\uc_enregistrercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_enregistrercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\form_accueil.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|C:\\Users\\Laeti\\Documents\\inscription\\inscription\\uc_affichercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2A407239-66D1-42CE-A1C9-5DB990710EF9}|inscription\\inscription.vbproj|solutionrelative:inscription\\uc_affichercli.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UC_afficherterr.vb",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_afficherterr.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_afficherterr.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_afficherterr.vb",
+              "RelativeToolTip": "inscription\\UC_afficherterr.vb",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-07T11:59:40.066Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "form_accueil.vb",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb",
+              "RelativeDocumentMoniker": "inscription\\form_accueil.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb",
+              "RelativeToolTip": "inscription\\form_accueil.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T14:13:14.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UC_affichercli.vb",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_affichercli.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_affichercli.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_affichercli.vb",
+              "RelativeToolTip": "inscription\\UC_affichercli.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-07T11:32:12.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UC_afficherterr.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_afficherterr.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_afficherterr.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_afficherterr.vb [Design]",
+              "RelativeToolTip": "inscription\\UC_afficherterr.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T21:33:35.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_enregistrercli.vb",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_enregistrercli.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_enregistrercli.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_enregistrercli.vb",
+              "RelativeToolTip": "inscription\\UC_enregistrercli.vb",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-07T08:27:31.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UC_enregistrercli.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_enregistrercli.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_enregistrercli.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_enregistrercli.vb [Design]",
+              "RelativeToolTip": "inscription\\UC_enregistrercli.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T21:32:23.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\Form1.vb",
+              "RelativeDocumentMoniker": "inscription\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\Form1.vb",
+              "RelativeToolTip": "inscription\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T10:05:19.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\Form1.vb",
+              "RelativeDocumentMoniker": "inscription\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\Form1.vb [Design]",
+              "RelativeToolTip": "inscription\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T10:02:03.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "form_accueil.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb",
+              "RelativeDocumentMoniker": "inscription\\form_accueil.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\form_accueil.vb [Design]",
+              "RelativeToolTip": "inscription\\form_accueil.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T12:47:13.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UC_affichercli.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_affichercli.vb",
+              "RelativeDocumentMoniker": "inscription\\UC_affichercli.vb",
+              "ToolTip": "C:\\Users\\Laeti\\Documents\\inscription\\inscription\\UC_affichercli.vb [Design]",
+              "RelativeToolTip": "inscription\\UC_affichercli.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T21:31:28.58Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
